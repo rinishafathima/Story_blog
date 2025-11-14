@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Readers' Stories | Reenu’s Journal{% endblock %}
+{% block content %}
+<div class="reader-stories">
+    <h1>💬 Readers’ Stories</h1>
+    <p>Real people. Real feelings. Real journeys.</p>
+
+    {% for story in stories %}
+        <div class="story-card">
+            {% if story.image %}
+                <img src="{{ story.image.url }}" alt="{{ story.title }}" class="story-img">
+            {% endif %}
+            <h2>{{ story.title }}</h2>
+            <p class="story-meta">by <b>{{ story.user.username }}</b> • {{ story.created_at|date:"M d, Y" }}</p>
+            <p class="story-content">{{ story.content|truncatechars:250 }}</p>
+        </div>
+    {% empty %}
+        <p>No stories yet 😶 Be the first to share yours!</p>
+    {% endfor %}
+</div>
+{% endblock %}

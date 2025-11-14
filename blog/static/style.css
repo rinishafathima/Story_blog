@@ -1,0 +1,470 @@
+/* -----------------------------------
+   COLOR PALETTE (for reference)
+   Emerald Deep: #03312E
+   Emerald: #0A4D3C
+   Wasabi: #DDEAC1
+   Gold: #E7C46F
+   Off White: #F7F7F2
+------------------------------------*/
+ 
+
+.pastel-hero {
+     height: 100vh; /* full viewport height */
+     display: flex; /*enable flexbox */
+     flex-direction: column; /*stack children vertically */
+     justify-content: center; /*vertical centering */
+     align-items: center;  /*horizontal centering */
+     text-align: center; 
+     background: linear-gradient(135deg, #e8f5e9, #f7fff8);
+     padding: 0 20px; /* small horizontal padding */
+}
+
+.hero-text h1 {
+    font-size: 5rem;
+    text-align:center;
+    color: #2f5d40;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #4f6f52;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+
+    display: inline-block;
+    padding: 12px 28px;
+    background: #2f5d40;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+    background: #264c34;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #03312E;   /* Deep emerald backdrop */
+    color: #F7F7F2;
+    margin: 0;
+}
+
+/* Serene poetic serif titles */
+h1, h2, h3, .detail-title, .heading {
+    font-family: 'Georgia', serif;
+    letter-spacing: 0.5px;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar {
+    background: rgba(228, 243, 227, 0.85);
+    /* padding: 1rem; */
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #0A4D3C;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #E7C46F; /* soft gold links */
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: hsl(12, 100%, 99%);
+    text-shadow: 0 0 5px #DDEAC180; /* subtle glow */
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #E7C46F;
+}
+
+/* ---------------- MESSAGES ---------------- */
+
+.messages {
+    margin: 1rem auto;
+    width: 90%;
+    max-width: 800px;
+}
+
+.alert {
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    color: #03312E;
+}
+
+.alert.success { background: #DDEAC1; }
+.alert.error { background: #F7C6C6; }
+.alert.info { background: #CDE2FF; }
+.alert.warning { background: #FFF1B3; }
+
+/* ---------------- FOOTER ---------------- */
+
+.footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background: #0A4D3C;
+    margin-top: 2rem;
+    color: #F7F7F2;
+}
+
+/* ---------------- HOME ---------------- */
+
+.home-section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.heading {
+    font-size: 2.2rem;
+    color: #E7C46F;
+}
+
+/* ---------------- POSTS GRID ---------------- */
+
+.post-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.post-card {
+    background: #0A4D3C;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s ease;
+    border: 1px solid #0e5d4c;
+}
+
+.post-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.post-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.post-content {
+    padding: 1rem 1.2rem;
+}
+
+.post-content h2 {
+    margin: 0 0 0.5rem;
+    color: #E7C46F;
+    font-family: 'Georgia', serif;
+    font-size: 1.4rem;
+}
+
+.snippet {
+    color: #DDEAC1;
+    font-size: 0.95rem;
+}
+
+.post-info {
+    color: #C9D9C4;
+    font-size: 0.85rem;
+    margin-top: 0.6rem;
+}
+
+.like-comment {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #DDEAC1;
+    margin-top: 0.8rem;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 0.8rem;
+    color: #E7C46F;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.read-more:hover {
+    text-shadow: 0 0 6px #E7C46Faa;
+}
+
+/* ---------------- NO POSTS ---------------- */
+.no-posts {
+    font-size: 1.1rem;
+    color: #DDEAC1;
+}
+
+/* ---------------- POST DETAIL PAGE ---------------- */
+
+.post-detail {
+    width: 90%;
+    max-width: 850px;
+    margin: 2rem auto;
+    background: #0A4D3C;
+    padding: 1.7rem;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    border: 1px solid #0e5d4c;
+}
+
+.detail-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.detail-title {
+    font-size: 2.2rem;
+    color: #E7C46F;
+}
+
+.detail-meta {
+    color: #DDEAC1;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.detail-content {
+    font-size: 1.1rem;
+    color: #F7F7F2;
+    line-height: 1.7;
+}
+
+/* Like button */
+.like-btn {
+    border: none;
+    background: #E7C46F;
+    color: #03312E;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: 0.2s;
+}
+
+.like-btn:hover {
+    box-shadow: 0 0 8px #E7C46Faa;
+}
+
+.liked {
+    background: #DDEAC1;
+}
+
+/* ---------------- COMMENTS ---------------- */
+
+.comments-section {
+    margin-top: 2.5rem;
+}
+
+.comment-form textarea {
+    width: 100%;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 0.95rem;
+    border: 1px solid #E7C46F50;
+    background: #03312E;
+    color: #F7F7F2;
+}
+
+.comment-btn {
+    background: #E7C46F;
+    color: #03312E;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.comment-btn:hover {
+    box-shadow: 0 0 8px #E7C46Faa;
+}
+
+.comment {
+    background: #0e5d4c;
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1rem;
+    color: #F7F7F2;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    color: #DDEAC1;
+    font-size: 0.9rem;
+}
+
+.comment-actions a {
+    color: #E7C46F;
+}
+
+.comment-actions a.delete {
+    color: #ff9a9a;
+}
+
+/* ---------------- SHARE FORM ---------------- */
+
+.share-container {
+    width: 80%;
+    max-width: 700px;
+    margin: 2rem auto;
+    background: #0A4D3C;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    border: 1px solid #0e5d4c;
+}
+
+.share-container h1 {
+    color: #E7C46F;
+}
+
+/* Form inputs */
+.share-form input, 
+.share-form textarea {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #E7C46F40;
+    background: #03312E;
+    color: #F7F7F2;
+}
+
+.submit-btn {
+    background: #E7C46F;
+    color: #03312E;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ---------------- ABOUT PAGE ---------------- */
+
+.about-section {
+    width: 90%;
+    max-width: 900px;
+    margin: 3rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background: #0A4D3C;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    padding: 2rem;
+    border: 1px solid #0e5d4c;
+}
+
+.about-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 1rem;
+    border: 4px solid #E7C46F80;
+}
+
+.about-text h1 {
+    color: #E7C46F;
+}
+
+.about-text p {
+    color: #F7F7F2;
+}
+
+.about-quote {
+    font-style: italic;
+    color: #DDEAC1;
+    margin-top: 1rem;
+    border-left: 4px solid #E7C46F;
+    padding-left: 12px;
+}
+
+/* Explore button */
+.explore-btn {
+    display: inline-block;
+    background: #E7C46F;
+    color: #03312E;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+/* ---------------- STORY ACTIONS ---------------- */
+
+.story-card {
+    background: #0A4D3C;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+
+.story-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.story-meta {
+    color: #DDEAC1;
+}
+
+.story-content {
+    color: #F7F7F2;
+}
+
+.story-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-edit {
+  background: #DDEAC1;
+  color: #03312E;
+}
+
+.btn-delete {
+  background: #ff9a9a;
+  color: #450000;
+}

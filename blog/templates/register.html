@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}Register | Reenu’s Journal{% endblock %}
+{% block content %}
+<div class="auth-container">
+    <h1>Join the Journal 💌</h1>
+    <p>Sign up and start interacting with stories, posts, and people.</p>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="auth-btn">Register</button>
+    </form>
+
+    <p class="switch-text">
+        Already have an account? <a href="{% url 'login' %}">Login here</a>
+    </p>
+</div>
+{% endblock %}

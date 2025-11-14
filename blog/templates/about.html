@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}About Me | Reenu’s Journal{% endblock %}
+{% block content %}
+{% load static %}
+
+<section class="about-section">
+    <div class="about-content">
+        <img src="{% static 'pic.jpg' %}" alt="Reenu" class="about-img">
+
+        <div class="about-text">
+            <h1>Hey, I’m Rinisha 💫</h1>
+            <p>
+                I’m a storyteller, thinker, and a full-stack dreamer from Wayanad.  
+                A physics grad chasing the hidden patterns of the universe, now tangled in code, but really just chasing understanding — of life, of people, of the quiet storms inside us all.
+            </p>
+ 
+            <p>
+                Here, I write to untangle, to question, to wander through the ordinary until it trembles with meaning. Maybe you’ll find pieces of yourself here too, or maybe just questions you didn’t know you had.🌸
+            </p>
+
+            <p class="about-quote">
+                “some will read,some will skip,some will judge...
+                I only seek those who truly feel.”
+            </p>
+
+            <a href="{% url 'reader_stories' %}" class="explore-btn">Read Stories →</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

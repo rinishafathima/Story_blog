@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}Edit Comment | Reenu’s Journal{% endblock %}
+{% block content %}
+<div class="comment-edit-container">
+    <h2>Edit Your Comment 💬</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="save-btn">Update Comment</button>
+        <a href="{% url 'home' %}" class="cancel-btn">Cancel</a>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Share Your Story | Reenu’s Journal{% endblock %}
+{% block content %}
+<div class="share-container">
+    <h1>🌿 Share Your Story</h1>
+    <p>Your words might heal someone’s heart or inspire their next step in life. Speak freely.</p>
+
+    <form method="POST" enctype="multipart/form-data" class="share-form">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="submit-btn">Share My Story</button>
+    </form>
+
+ 
+
+</div>
+{% endblock %}
